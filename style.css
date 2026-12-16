@@ -1,0 +1,254 @@
+
+/* 1. Global Styles */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fb;
+    color: #1f2937;
+    line-height: 1.7;
+}
+
+.section {
+    padding: 60px 10%;
+}
+
+h2 {
+    color: #1d4ed8;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+/* 2. Header */
+
+.header {
+    background: linear-gradient(135deg, #101827, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    color: #dbeafe;
+}
+
+/* 3. Navigation */
+
+.navbar {
+    background-color: #2563eb;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #bef264;
+    transform: translateY(-3px);
+}
+
+/* 4. About Section */
+
+.about {
+    text-align: center;
+}
+
+.about img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2563eb;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+}
+
+/* 5. Skills Section */
+
+.skills {
+    background-color: #eaf0ff;
+}
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+}
+
+.skills li {
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    border: 1px solid #dbeafe;
+    transition: 0.3s;
+}
+
+.skills li:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+/* 6. Projects Section */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.project-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* 7. Contact Section */
+
+.contact {
+    background-color: #eaf0ff;
+}
+
+form {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #2563eb;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1e40af;
+    transform: translateY(-3px);
+}
+
+/* 8. Footer */
+
+.footer {
+    background-color: #101827;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* 9. Tablet Responsive Design */
+
+@media screen and (max-width: 768px) {
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 45px 7%;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        gap: 18px;
+    }
+}
+
+/* 10. Mobile Responsive Design */
+
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 35px 12px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .header p {
+        font-size: 12px;
+    }
+
+    .navbar {
+        gap: 12px;
+    }
+
+    .navbar a {
+        font-size: 13px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .project-card {
+        padding: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
