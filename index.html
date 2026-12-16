@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakthivel | My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #101827;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #2563eb;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 40px 10%;
+        }
+
+        h2 {
+            color: #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .about {
+            text-align: center;
+        }
+
+        .about img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            margin-left: 25px;
+        }
+
+        .projects {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 220px;
+            box-shadow: 0 2px 10px #ddd;
+        }
+
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        form {
+            max-width: 500px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            background: #101827;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sakthivel Murugesan</h1>
+        <p>Web Developer | Python Programmer | Data Analyst</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+
+        <img src="profile.jpg"
+             alt="Profile photograph of Sakthivel Murugesan">
+
+        <p>
+            Hello! I am Sakthivel Murugesan.
+            I am an aspiring developer interested in
+            web development, Python programming and
+            data analytics. I enjoy building real-world
+            projects and learning new technologies.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML and CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>React.js</li>
+            <li>Power BI</li>
+            <li>SQL</li>
+            <li>MySQL</li>
+        </ul>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="projects">
+
+            <article class="card">
+                <h3>Smart Food Rescue</h3>
+                <p>
+                    A food donation platform that connects
+                    food donors with NGOs to reduce food waste.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>ClassIQ</h3>
+                <p>
+                    An AI-powered smart classroom and
+                    academic management system.
+                </p>
+            </article>
+
+            <article class="card">
+                <h3>Stock Market Dashboard</h3>
+                <p>
+                    A Power BI dashboard that analyzes
+                    global stock market performance.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="#" method="post">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                   name="name" placeholder="Enter your name"
+                   required>
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email"
+                   name="email" placeholder="Enter your email"
+                   required>
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message"
+                      rows="5" placeholder="Write your message"
+                      required></textarea>
+
+            <button type="submit">Send Message</button>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Sakthivel Murugesan. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
